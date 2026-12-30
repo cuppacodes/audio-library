@@ -72,6 +72,8 @@
     "stalker_v7": "Close creature breathing and hissing · V7",
     "span_v7": "Railway span from below · V7",
     "chopper_v7": "Rotors crossing the field · V7",
-    "flyby_v7": "Low turbine flyby · V7"
+    "flyby_v7": "Low turbine flyby · V7",
+    "fright_v7": "Short startled scream in a garage · V7",
+    "panic_v7": "Breaking scream and gasps under a bridge · V7"
   }
 }
