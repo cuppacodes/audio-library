@@ -25,7 +25,13 @@
     "hinge_v3": "Worn door hinge · V3",
     "duck_v3": "Two duck calls · V3",
     "siren_v3": "Passing siren · V3",
-    "gunshot_v3": "Outdoor gunshot · V3"
+    "gunshot_v3": "Outdoor gunshot · V3",
+    "hinge_v4": "Two worn hinges · V4",
+    "duck_v4": "Mallard double call · V4",
+    "car_v4": "V8 revs from idle · V4",
+    "motorbike_v4": "Inline four on the road · V4",
+    "siren_v4": "Street siren pass · V4",
+    "gunshot_v4": "Outdoor report and echoes · V4"
   },
   "studio": {
     "car": "Car rev",
