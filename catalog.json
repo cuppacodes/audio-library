@@ -168,6 +168,23 @@
     }
   },
   {
+    "id": "scenes/hoarse_v7",
+    "title": "Procedural hoarse yell and recovery \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 216000,
+    "rate": 48000,
+    "seconds": 4.5,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hoarse_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hoarse_v7.mp3",
+    "sha256": "791f5aff79f3059294f0c6c3ca2a629efd87ea62dac57882530094995fb782f0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Procedural hoarse yell and recovery \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/hoarse_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hoarse_v7.json",
+    "loop": false,
+    "sources": {}
+  },
+  {
     "id": "scenes/jet_v7",
     "title": "Fast jet crossing low over a field \u00b7 V7",
     "source": "V7 environments and events",
@@ -186,6 +203,57 @@
       "fastjet": {
         "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fastjet.source.wav",
         "sha256": "d72c7e7ef281d1ceff998799bc714d34894502b0dbbbca30794097a04131734f"
+      }
+    }
+  },
+  {
+    "id": "scenes/larynx_v7",
+    "title": "Procedural high cry and gasps \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 175200,
+    "rate": 48000,
+    "seconds": 3.65,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/larynx_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/larynx_v7.mp3",
+    "sha256": "e52227e3accf5fee90d81d2b574c1d55eefbccbdab4c71bc9f9dd9a63adf667b",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Procedural high cry and gasps \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/larynx_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/larynx_v7.json",
+    "loop": false,
+    "sources": {}
+  },
+  {
+    "id": "scenes/panic_break_v7",
+    "title": "Panic scream breaking into air \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 234720,
+    "rate": 48000,
+    "seconds": 4.89,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panic_break_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panic_break_v7.mp3",
+    "sha256": "b4e24593bad3dac58e7480ed7a1656d6dd3134eac3a7bb66b1d8895206e1c00a",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Panic scream breaking into air \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/panic_break_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panic_break_v7.json",
+    "loop": false,
+    "sources": {
+      "fear": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fear.source.wav",
+        "sha256": "624e3bf575db4bc9298713dcb97bc6ab14b0da740a2b7a0ad2d820aee4475233"
+      },
+      "breaking_cry": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/breaking_cry.source.wav",
+        "sha256": "15d4f61cab1bff1a890f0a776ada41b513d2d1b8bdfe64b986f7cf2026ee5790"
+      },
+      "frayed_voice": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/frayed_voice.source.wav",
+        "sha256": "7e089d6e4c131ef10997b4d3ced7558fe0ec27488843b45d017c6fc5b45f5148"
+      },
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
       }
     }
   },
@@ -324,6 +392,40 @@
       "hiss": {
         "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hiss.source.wav",
         "sha256": "34cf6b51644934a5f2e60f0d1aa8ea528b141719166f50705ac763917b670440"
+      }
+    }
+  },
+  {
+    "id": "scenes/startle_high_v7",
+    "title": "Startled cry rising in pitch \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 175200,
+    "rate": 48000,
+    "seconds": 3.65,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/startle_high_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/startle_high_v7.mp3",
+    "sha256": "8efd1da0ca7737b6f1994eb23b053d388324574e4ccc810173673bf435a74159",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Startled cry rising in pitch \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/startle_high_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/startle_high_v7.json",
+    "loop": false,
+    "sources": {
+      "shallow_gasp": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shallow_gasp.source.wav",
+        "sha256": "b55cf5b7f18d375404116ba2831682fae7a199eaa6577db5381a52cad7d421c0"
+      },
+      "shock_cry": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shock_cry.source.wav",
+        "sha256": "94dc114a1a7da5a70fd75f8a18a8bada9fe93609ebe45e93ba802f8b1d2a9320"
+      },
+      "frayed_voice": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/frayed_voice.source.wav",
+        "sha256": "7e089d6e4c131ef10997b4d3ced7558fe0ec27488843b45d017c6fc5b45f5148"
+      },
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
       }
     }
   },

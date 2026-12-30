@@ -74,6 +74,10 @@
     "chopper_v7": "Rotors crossing the field · V7",
     "flyby_v7": "Low turbine flyby · V7",
     "fright_v7": "Short startled scream in a garage · V7",
-    "panic_v7": "Breaking scream and gasps under a bridge · V7"
+    "panic_v7": "Breaking scream and gasps under a bridge · V7",
+    "startle_high_v7": "Startled cry rising in pitch · V7",
+    "panic_break_v7": "Panic scream breaking into air · V7",
+    "larynx_v7": "Procedural high cry and gasps · V7",
+    "hoarse_v7": "Procedural hoarse yell and recovery · V7"
   }
 }
