@@ -58,5 +58,20 @@
     "car_pass_v6": "Sports car accelerating past · V6",
     "cruiser_v6": "Heavy motorbike pass · V6",
     "police_pass_v6": "Police car rushing past · V6"
+  },
+  "scenes": {
+    "rumble_v7": "Deep structural rumble · V7",
+    "train_v7": "Heavy train crossing overhead · V7",
+    "helicopter_v7": "Low helicopter pass · V7",
+    "jet_v7": "Fast jet crossing low over a field · V7",
+    "distant_shot_v7": "Distant single shot across city blocks · V7",
+    "shootout_v7": "Distant exchange of gunfire · V7",
+    "argument_v7": "Raised voices through the apartment wall · V7",
+    "scream_v7": "A frightened scream in a stairwell · V7",
+    "creature_v7": "Cornered creature in a tunnel · V7",
+    "stalker_v7": "Close creature breathing and hissing · V7",
+    "span_v7": "Railway span from below · V7",
+    "chopper_v7": "Rotors crossing the field · V7",
+    "flyby_v7": "Low turbine flyby · V7"
   }
 }

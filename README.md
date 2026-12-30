@@ -11,6 +11,26 @@ Audio and its accompanying recipes are offered under [CC BY 4.0](https://creativ
 
 The [synthesizer and sound-design skill](https://github.com/cuppacodes/sound-design) are available separately under GPLv3. The [FiveM builder](https://github.com/cuppacodes/fivem-audiobuild) can package mono one-shots.
 
+## V7 environments and events
+
+Includes sudden gunfire, raised voices, screams and creature sounds. Start low. Download the library to [remix the scenes on CPU](https://github.com/cuppacodes/sound-design/blob/main/references/environments.md). The recipes name each procedural layer and saved local MOSS source. The catalog lists the source links and checksums. Loop the WAV, not the MP3.
+
+| Sound | Duration | Channels | Listen | Download | Recipe |
+| --- | ---: | --- | --- | --- | --- |
+| Raised voices through the apartment wall · V7 | 10.20 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/argument_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/argument_v7.wav) | [JSON](scenes/argument_v7.json) |
+| Rotors crossing the field · V7 | 11.00 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/chopper_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/chopper_v7.wav) | [JSON](scenes/chopper_v7.json) |
+| Cornered creature in a tunnel · V7 | 8.40 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/creature_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/creature_v7.wav) | [JSON](scenes/creature_v7.json) |
+| Distant single shot across city blocks · V7 | 5.50 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_shot_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_shot_v7.wav) | [JSON](scenes/distant_shot_v7.json) |
+| Low turbine flyby · V7 | 10.00 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/flyby_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/flyby_v7.wav) | [JSON](scenes/flyby_v7.json) |
+| Low helicopter pass · V7 | 11.40 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/helicopter_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/helicopter_v7.wav) | [JSON](scenes/helicopter_v7.json) |
+| Fast jet crossing low over a field · V7 | 10.30 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/jet_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/jet_v7.wav) | [JSON](scenes/jet_v7.json) |
+| Deep structural rumble · V7 · loop | 18.00 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/rumble_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/rumble_v7.wav) | [JSON](scenes/rumble_v7.json) |
+| A frightened scream in a stairwell · V7 | 5.45 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/scream_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/scream_v7.wav) | [JSON](scenes/scream_v7.json) |
+| Distant exchange of gunfire · V7 | 13.00 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shootout_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shootout_v7.wav) | [JSON](scenes/shootout_v7.json) |
+| Railway span from below · V7 | 11.00 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/span_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/span_v7.wav) | [JSON](scenes/span_v7.json) |
+| Close creature breathing and hissing · V7 | 7.90 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/stalker_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/stalker_v7.wav) | [JSON](scenes/stalker_v7.json) |
+| Heavy train crossing overhead · V7 | 12.30 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/train_v7.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/train_v7.wav) | [JSON](scenes/train_v7.json) |
+
 ## Local neural synthesis and scene processing
 
 V6 starts with a local [MOSS-SoundEffect v2](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0) generation from text. Download the JSON and its source WAV together. Recreate or edit the mix on CPU with the [V6 replay guide](https://github.com/cuppacodes/sound-design/blob/main/references/neural.md).

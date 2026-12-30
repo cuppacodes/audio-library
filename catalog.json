@@ -1,5 +1,287 @@
 [
   {
+    "id": "scenes/argument_v7",
+    "title": "Raised voices through the apartment wall \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 489600,
+    "rate": 48000,
+    "seconds": 10.2,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/argument_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/argument_v7.mp3",
+    "sha256": "9ef40d41a7a1b24771867d94f79f4cfc8ff41ced5338b378103230cfe61e6b06",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Raised voices through the apartment wall \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/argument_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/argument_v7.json",
+    "loop": false,
+    "sources": {
+      "neighbours": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/neighbours.source.wav",
+        "sha256": "af7a054198ab83ba7da626696108f21e198a44125f2fa4f3b80454f22780ce99"
+      },
+      "other_room": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/other_room.source.wav",
+        "sha256": "7b81ee8ccb2132860b45478771ee108d05a81d58788b5ea3435e680435bdb728"
+      },
+      "raised_voices": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/raised_voices.source.wav",
+        "sha256": "1a889dd81b9e7cbfcb4c591c358c88345071d0578941e2c78e9a8f1bc745dbc4"
+      }
+    }
+  },
+  {
+    "id": "scenes/chopper_v7",
+    "title": "Rotors crossing the field \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 528000,
+    "rate": 48000,
+    "seconds": 11.0,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/chopper_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/chopper_v7.mp3",
+    "sha256": "ca51ef58c053a34ae49ecc00c50639261739d0664fbcc8e4a8c8798fb3d1c78e",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Rotors crossing the field \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/chopper_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/chopper_v7.json",
+    "loop": false,
+    "sources": {}
+  },
+  {
+    "id": "scenes/creature_v7",
+    "title": "Cornered creature in a tunnel \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 403200,
+    "rate": 48000,
+    "seconds": 8.4,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/creature_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/creature_v7.mp3",
+    "sha256": "03dcf071f955b5ea9d181aeda898003ca14cef3c8048e6fa7b82ab0d33a98043",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Cornered creature in a tunnel \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/creature_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/creature_v7.json",
+    "loop": false,
+    "sources": {
+      "guttural": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/guttural.source.wav",
+        "sha256": "75d4036a0472e1ae9e3fe2c30be1bfae5ffa14dc9b58bce9f3b08a1cff3c0d2d"
+      },
+      "snarl": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/snarl.source.wav",
+        "sha256": "a2358b5e07fe8dce3cc8698127a884ea8a8faeb4f188a418871f474a5a032298"
+      }
+    }
+  },
+  {
+    "id": "scenes/distant_shot_v7",
+    "title": "Distant single shot across city blocks \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 264000,
+    "rate": 48000,
+    "seconds": 5.5,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_shot_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_shot_v7.mp3",
+    "sha256": "388d30862cce1916168fe3de093f4c4a9c40a7b725ee69803d2be07fd78d6b1a",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Distant single shot across city blocks \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/distant_shot_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_shot_v7.json",
+    "loop": false,
+    "sources": {
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      }
+    }
+  },
+  {
+    "id": "scenes/flyby_v7",
+    "title": "Low turbine flyby \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 480000,
+    "rate": 48000,
+    "seconds": 10.0,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/flyby_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/flyby_v7.mp3",
+    "sha256": "f5fa04f66301862133e59ca97b6d032e6bfcf9bfc65bab74be1755116ad33293",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Low turbine flyby \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/flyby_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/flyby_v7.json",
+    "loop": false,
+    "sources": {}
+  },
+  {
+    "id": "scenes/helicopter_v7",
+    "title": "Low helicopter pass \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 547200,
+    "rate": 48000,
+    "seconds": 11.4,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/helicopter_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/helicopter_v7.mp3",
+    "sha256": "da634df7c88599eb70127350314578df445f48dd5cbb3b244d2168793d8eb5ac",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Low helicopter pass \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/helicopter_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/helicopter_v7.json",
+    "loop": false,
+    "sources": {
+      "lowpass": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/lowpass.source.wav",
+        "sha256": "4a0a40b3f8ec3242a3a7e2e730f175d3339b0a157860317a0506ef67df2f4bd4"
+      }
+    }
+  },
+  {
+    "id": "scenes/jet_v7",
+    "title": "Fast jet crossing low over a field \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 494400,
+    "rate": 48000,
+    "seconds": 10.3,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/jet_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/jet_v7.mp3",
+    "sha256": "c43ee2563cb6ec0134943ec66722b9f64aca22f0af8575b7ac8cc65aa774456d",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Fast jet crossing low over a field \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/jet_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/jet_v7.json",
+    "loop": false,
+    "sources": {
+      "fastjet": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fastjet.source.wav",
+        "sha256": "d72c7e7ef281d1ceff998799bc714d34894502b0dbbbca30794097a04131734f"
+      }
+    }
+  },
+  {
+    "id": "scenes/rumble_v7",
+    "title": "Deep structural rumble \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 864000,
+    "rate": 48000,
+    "seconds": 18.0,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/rumble_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/rumble_v7.mp3",
+    "sha256": "59e674790b4443e21dbf3439af4fb60292b5d4585a19d45fa4958d59be56ee0c",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Deep structural rumble \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/rumble_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/rumble_v7.json",
+    "loop": true,
+    "sources": {}
+  },
+  {
+    "id": "scenes/scream_v7",
+    "title": "A frightened scream in a stairwell \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 261600,
+    "rate": 48000,
+    "seconds": 5.45,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/scream_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/scream_v7.mp3",
+    "sha256": "dfc1fb2e4735b6cd0c517a839850d5e20ff920133ebd3b4d506761525024d222",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "A frightened scream in a stairwell \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/scream_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/scream_v7.json",
+    "loop": false,
+    "sources": {
+      "shriek": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shriek.source.wav",
+        "sha256": "870410f2d488fb5a5cc70c8ca800f5583918103d154597bdde519810c32d2bcd"
+      }
+    }
+  },
+  {
+    "id": "scenes/shootout_v7",
+    "title": "Distant exchange of gunfire \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 624000,
+    "rate": 48000,
+    "seconds": 13.0,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shootout_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shootout_v7.mp3",
+    "sha256": "1422e6cd652d61ac95df37d118aaf759caaf3c84992cf794d0519fa0c79ec3cd",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Distant exchange of gunfire \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/shootout_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shootout_v7.json",
+    "loop": false,
+    "sources": {
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      }
+    }
+  },
+  {
+    "id": "scenes/span_v7",
+    "title": "Railway span from below \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 528000,
+    "rate": 48000,
+    "seconds": 11.0,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/span_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/span_v7.mp3",
+    "sha256": "f6c6c10ee27c3cc3dc7484ad1e18e8461c7c8d0e47be5d179335b934c2b5fa18",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Railway span from below \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/span_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/span_v7.json",
+    "loop": false,
+    "sources": {}
+  },
+  {
+    "id": "scenes/stalker_v7",
+    "title": "Close creature breathing and hissing \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 379200,
+    "rate": 48000,
+    "seconds": 7.9,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/stalker_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/stalker_v7.mp3",
+    "sha256": "9acee0d60efc0e9bc8f64e22db4e1717c6328571bab51629c702996ba5082ea4",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Close creature breathing and hissing \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/stalker_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/stalker_v7.json",
+    "loop": false,
+    "sources": {
+      "hiss": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hiss.source.wav",
+        "sha256": "34cf6b51644934a5f2e60f0d1aa8ea528b141719166f50705ac763917b670440"
+      }
+    }
+  },
+  {
+    "id": "scenes/train_v7",
+    "title": "Heavy train crossing overhead \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 590400,
+    "rate": 48000,
+    "seconds": 12.3,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/train_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/train_v7.mp3",
+    "sha256": "e481732445117891f1cb6f21988c2b45b6f0fbce8ed5c58325e6d3a4b7c0fe8c",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Heavy train crossing overhead \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/train_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/train_v7.json",
+    "loop": false,
+    "sources": {
+      "viaduct": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/viaduct.source.wav",
+        "sha256": "bd6c20159fa4141dde9a24d9017f3f5493c23b0929b3c961eded50655eaf2ea0"
+      }
+    }
+  },
+  {
     "id": "neural/car_pass_v6",
     "title": "Sports car accelerating past \u00b7 V6",
     "source": "Local neural synthesis and scene processing",
