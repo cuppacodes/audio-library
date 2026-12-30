@@ -78,6 +78,14 @@
     "startle_high_v7": "Startled cry rising in pitch · V7",
     "panic_break_v7": "Panic scream breaking into air · V7",
     "larynx_v7": "Procedural high cry and gasps · V7",
-    "hoarse_v7": "Procedural hoarse yell and recovery · V7"
+    "hoarse_v7": "Procedural hoarse yell and recovery · V7",
+    "effort_v7": "Low exertion grunt · V7",
+    "heave_v7": "Strained heave and release · V7",
+    "winded_v7": "A sudden loss of breath · V7",
+    "panting_v7": "Struggling to catch breath · V7",
+    "mutter_v7": "Two quiet closed-mouth murmurs · V7",
+    "murmurs_v7": "Muffled voices behind a door · V7",
+    "yelp_v7": "Startled yelp and two breaths · V7",
+    "outcry_v7": "Scream breaking into air · V7"
   }
 }

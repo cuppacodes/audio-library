@@ -95,6 +95,28 @@
     }
   },
   {
+    "id": "scenes/effort_v7",
+    "title": "Low exertion grunt \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 51408,
+    "rate": 48000,
+    "seconds": 1.071,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/effort_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/effort_v7.mp3",
+    "sha256": "1bed402e6fece220d5077cf7099af42b2f387cf0c4ce111b447880aa05e6d64e",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Low exertion grunt \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/effort_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/effort_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      }
+    }
+  },
+  {
     "id": "scenes/flyby_v7",
     "title": "Low turbine flyby \u00b7 V7",
     "source": "V7 environments and events",
@@ -142,6 +164,32 @@
       "catch_breath": {
         "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
         "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      }
+    }
+  },
+  {
+    "id": "scenes/heave_v7",
+    "title": "Strained heave and release \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 61056,
+    "rate": 48000,
+    "seconds": 1.272,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/heave_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/heave_v7.mp3",
+    "sha256": "72aa8cf7c4271c5463506083235dc057813f60ba3a8be194c901057391c8bb43",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Strained heave and release \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/heave_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/heave_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      },
+      "breaking_cry": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/breaking_cry.source.wav",
+        "sha256": "15d4f61cab1bff1a890f0a776ada41b513d2d1b8bdfe64b986f7cf2026ee5790"
       }
     }
   },
@@ -224,6 +272,88 @@
     "sources": {}
   },
   {
+    "id": "scenes/murmurs_v7",
+    "title": "Muffled voices behind a door \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 258000,
+    "rate": 48000,
+    "seconds": 5.375,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/murmurs_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/murmurs_v7.mp3",
+    "sha256": "ef92de89fae9f8890f7a4b0ac0eb06cf2975b316c515c210519f486c6e9457c9",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Muffled voices behind a door \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/murmurs_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/murmurs_v7.json",
+    "loop": false,
+    "sources": {
+      "neighbours": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/neighbours.source.wav",
+        "sha256": "af7a054198ab83ba7da626696108f21e198a44125f2fa4f3b80454f22780ce99"
+      },
+      "other_room": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/other_room.source.wav",
+        "sha256": "7b81ee8ccb2132860b45478771ee108d05a81d58788b5ea3435e680435bdb728"
+      }
+    }
+  },
+  {
+    "id": "scenes/mutter_v7",
+    "title": "Two quiet closed-mouth murmurs \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 100944,
+    "rate": 48000,
+    "seconds": 2.103,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/mutter_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/mutter_v7.mp3",
+    "sha256": "c4bc8b0a069d27a8ab25a9703f3f2e36beb15e865eaa77b04ee840c3c55cc52f",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Two quiet closed-mouth murmurs \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/mutter_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/mutter_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      },
+      "other_room": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/other_room.source.wav",
+        "sha256": "7b81ee8ccb2132860b45478771ee108d05a81d58788b5ea3435e680435bdb728"
+      }
+    }
+  },
+  {
+    "id": "scenes/outcry_v7",
+    "title": "Scream breaking into air \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 140160,
+    "rate": 48000,
+    "seconds": 2.92,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/outcry_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/outcry_v7.mp3",
+    "sha256": "1ff9c8d797154d7f6e21a2fb0f5fbb6db8ee745a42df79db556c13d8dfdd318e",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Scream breaking into air \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/outcry_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/outcry_v7.json",
+    "loop": false,
+    "sources": {
+      "fear": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fear.source.wav",
+        "sha256": "624e3bf575db4bc9298713dcb97bc6ab14b0da740a2b7a0ad2d820aee4475233"
+      },
+      "breaking_cry": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/breaking_cry.source.wav",
+        "sha256": "15d4f61cab1bff1a890f0a776ada41b513d2d1b8bdfe64b986f7cf2026ee5790"
+      },
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      }
+    }
+  },
+  {
     "id": "scenes/panic_break_v7",
     "title": "Panic scream breaking into air \u00b7 V7",
     "source": "V7 environments and events",
@@ -288,6 +418,32 @@
       "catch_breath": {
         "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
         "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      }
+    }
+  },
+  {
+    "id": "scenes/panting_v7",
+    "title": "Struggling to catch breath \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 158880,
+    "rate": 48000,
+    "seconds": 3.31,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panting_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panting_v7.mp3",
+    "sha256": "dd6ff7a1325915f6057412704fd58d75d3bdf8a8d72832082908c0bebf261173",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Struggling to catch breath \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/panting_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/panting_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      },
+      "fear": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fear.source.wav",
+        "sha256": "624e3bf575db4bc9298713dcb97bc6ab14b0da740a2b7a0ad2d820aee4475233"
       }
     }
   },
@@ -448,6 +604,58 @@
       "viaduct": {
         "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/viaduct.source.wav",
         "sha256": "bd6c20159fa4141dde9a24d9017f3f5493c23b0929b3c961eded50655eaf2ea0"
+      }
+    }
+  },
+  {
+    "id": "scenes/winded_v7",
+    "title": "A sudden loss of breath \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 45888,
+    "rate": 48000,
+    "seconds": 0.956,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/winded_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/winded_v7.mp3",
+    "sha256": "9f6c5a2a6af398929e79faa26dc261dd89b5331efbdca0722324b1fdc4e666ef",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "A sudden loss of breath \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/winded_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/winded_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      }
+    }
+  },
+  {
+    "id": "scenes/yelp_v7",
+    "title": "Startled yelp and two breaths \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 103680,
+    "rate": 48000,
+    "seconds": 2.16,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/yelp_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/yelp_v7.mp3",
+    "sha256": "1b52d09c098cd7163d1c6c668774b69e34f60ca7f991676d31e604e51af42537",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Startled yelp and two breaths \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/yelp_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/yelp_v7.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      },
+      "shock_cry": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/shock_cry.source.wav",
+        "sha256": "94dc114a1a7da5a70fd75f8a18a8bada9fe93609ebe45e93ba802f8b1d2a9320"
+      },
+      "fear": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/fear.source.wav",
+        "sha256": "624e3bf575db4bc9298713dcb97bc6ab14b0da740a2b7a0ad2d820aee4475233"
       }
     }
   },
