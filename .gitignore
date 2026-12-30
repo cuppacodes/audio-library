@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/catalog.json
+!/tracks.json
+!/procedural/
+!/studio/
+!/procedural/*.wav
+!/procedural/*.mp3
+!/procedural/*.json
+!/studio/*.wav
+!/studio/*.mp3

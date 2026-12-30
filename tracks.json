@@ -1,0 +1,23 @@
+{
+  "procedural": {
+    "hinge": "Worn door hinge",
+    "car": "V8 throttle blip",
+    "motorbike": "Motorbike acceleration",
+    "siren": "Emergency siren",
+    "duck": "Duck call",
+    "metal": "Metal strike",
+    "gunshot": "Single report",
+    "wind": "Wind in leaves",
+    "rain": "Steady rain",
+    "vowel": "Breathy vowel"
+  },
+  "studio": {
+    "car": "Car rev",
+    "motorbike": "Motorbike pass",
+    "duck": "Duck quack",
+    "gunshot": "Single gunshot",
+    "siren": "Police siren",
+    "hinge": "Door hinge",
+    "piano_drums": "Piano and drums"
+  }
+}
