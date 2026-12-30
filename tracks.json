@@ -51,6 +51,12 @@
     "gunshot_v6": "Outdoor handgun report · V6",
     "door_v6": "Interior door with latch and stop · V6",
     "mallard_v6": "Two isolated duck quacks · V6",
-    "rifle_v6": "Rifle report across a valley · V6"
+    "rifle_v6": "Rifle report across a valley · V6",
+    "car_v6": "Close V8 throttle rev · V6",
+    "motorbike_v6": "Sportbike racing past · V6",
+    "siren_v6": "Emergency siren wail · V6",
+    "car_pass_v6": "Sports car accelerating past · V6",
+    "cruiser_v6": "Heavy motorbike pass · V6",
+    "police_pass_v6": "Police car rushing past · V6"
   }
 }
