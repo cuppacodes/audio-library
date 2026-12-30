@@ -11,6 +11,19 @@ Audio and its accompanying recipes are offered under [CC BY 4.0](https://creativ
 
 The [synthesizer and sound-design skill](https://github.com/cuppacodes/sound-design) are available separately under GPLv3. The [FiveM builder](https://github.com/cuppacodes/fivem-audiobuild) can package mono one-shots.
 
+## Local neural synthesis and scene processing
+
+V6 starts with a local [MOSS-SoundEffect v2](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0) generation from text. Download the JSON and its source WAV together. Recreate or edit the mix on CPU with the [V6 replay guide](https://github.com/cuppacodes/sound-design/blob/main/references/neural.md).
+
+| Sound | Duration | Channels | Listen | Download | Recipe |
+| --- | ---: | --- | --- | --- | --- |
+| Interior door with latch and stop · V6 | 2.92 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.wav) | [JSON](neural/door_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav) |
+| Rapid mallard calls · V6 | 3.47 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/duck_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/duck_v6.wav) | [JSON](neural/duck_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/duck_v6.source.wav) |
+| Outdoor handgun report · V6 | 3.25 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.wav) | [JSON](neural/gunshot_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav) |
+| Worn wooden door hinge · V6 | 3.02 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/hinge_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/hinge_v6.wav) | [JSON](neural/hinge_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/hinge_v6.source.wav) |
+| Two isolated duck quacks · V6 | 1.96 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/mallard_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/mallard_v6.wav) | [JSON](neural/mallard_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/mallard_v6.source.wav) |
+| Rifle report across a valley · V6 | 3.83 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.wav) | [JSON](neural/rifle_v6.json) / [source](https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav) |
+
 ## Procedural engine
 
 Render a recipe with `python scripts/synth.py render file.json -o take.wav` in the skill folder. For a moving FiveM emitter, remove each layer's `travel` (V3 uses `speed`, set it to zero) and render with `--mono`. V3 through V5 enforce scratch mode and need no profiles. The V2 car, bike, duck, hinge, gunshot and siren use spectral measurements of the corresponding [studio clips](studio) by cuppacodes. The engine synthesizes the tones and noise locally, then adds a physical model and spatial processing. Earlier mono recipes remain available below.

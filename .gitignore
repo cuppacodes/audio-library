@@ -12,3 +12,7 @@
 !/procedural/*.json
 !/studio/*.wav
 !/studio/*.mp3
+!/neural/
+!/neural/*.json
+!/neural/*.mp3
+!/neural/*.wav

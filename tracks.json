@@ -44,5 +44,13 @@
     "siren": "Police siren",
     "hinge": "Door hinge",
     "piano_drums": "Piano and drums"
+  },
+  "neural": {
+    "hinge_v6": "Worn wooden door hinge · V6",
+    "duck_v6": "Rapid mallard calls · V6",
+    "gunshot_v6": "Outdoor handgun report · V6",
+    "door_v6": "Interior door with latch and stop · V6",
+    "mallard_v6": "Two isolated duck quacks · V6",
+    "rifle_v6": "Rifle report across a valley · V6"
   }
 }
