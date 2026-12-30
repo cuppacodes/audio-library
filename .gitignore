@@ -20,6 +20,9 @@
 !/scenes/*.json
 !/scenes/*.mp3
 !/scenes/*.wav
+!/field/
+!/field/*.wav
+!/field/README.md
 !/packs/
 !/packs/m249/
 !/packs/m249/README.md
