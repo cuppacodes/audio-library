@@ -31,7 +31,10 @@
     "car_v4": "V8 revs from idle · V4",
     "motorbike_v4": "Inline four on the road · V4",
     "siren_v4": "Street siren pass · V4",
-    "gunshot_v4": "Outdoor report and echoes · V4"
+    "gunshot_v4": "Outdoor report and echoes · V4",
+    "hinge_v5": "Hinge with latch and stop · V5",
+    "duck_v5": "Mallard calling three times · V5",
+    "gunshot_v5": "Shot with open-air echoes · V5"
   },
   "studio": {
     "car": "Car rev",
