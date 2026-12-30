@@ -20,3 +20,7 @@
 !/scenes/*.json
 !/scenes/*.mp3
 !/scenes/*.wav
+!/packs/
+!/packs/m249/
+!/packs/m249/README.md
+!/packs/m249/cuppa_m249.zip

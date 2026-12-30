@@ -86,6 +86,12 @@
     "mutter_v7": "Two quiet closed-mouth murmurs · V7",
     "murmurs_v7": "Muffled voices behind a door · V7",
     "yelp_v7": "Startled yelp and two breaths · V7",
-    "outcry_v7": "Scream breaking into air · V7"
+    "outcry_v7": "Scream breaking into air · V7",
+    "m249_bursts_v7": "M249 · Short bursts at the tree line · V7",
+    "m249_close_v7": "M249 · Sustained burst up close · V7",
+    "m249_underpass_v7": "M249 · Concrete underpass · V7",
+    "m249_suppressed_v7": "M249 · Suppressed bursts · V7",
+    "m249_distant_v7": "M249 · Distant bursts beyond the ridge · V7",
+    "m249_reload_v7": "M249 · Belt and reload Foley · V7"
   }
 }

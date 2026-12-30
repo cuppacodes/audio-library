@@ -272,6 +272,178 @@
     "sources": {}
   },
   {
+    "id": "scenes/m249_bursts_v7",
+    "title": "M249 \u00b7 Short bursts at the tree line \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 181104,
+    "rate": 48000,
+    "seconds": 3.773,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_bursts_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_bursts_v7.mp3",
+    "sha256": "b1fed53ef91496491c711ebdf35fe7fe2188430f14cc26e0b0f2611e7fe22821",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Short bursts at the tree line \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_bursts_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_bursts_v7.json",
+    "loop": false,
+    "sources": {
+      "door_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav",
+        "sha256": "756e14ce013e291f31cfbb463505db1ca1b5fabd3d0f4946d09194bec1ceadaa"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
+    "id": "scenes/m249_close_v7",
+    "title": "M249 \u00b7 Sustained burst up close \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 144658,
+    "rate": 48000,
+    "seconds": 3.013708,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_close_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_close_v7.mp3",
+    "sha256": "f571370304dec9f49c25b55aa0bb670442cbed369e6cf110b9bc6cf057340e0f",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Sustained burst up close \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_close_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_close_v7.json",
+    "loop": false,
+    "sources": {
+      "door_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav",
+        "sha256": "756e14ce013e291f31cfbb463505db1ca1b5fabd3d0f4946d09194bec1ceadaa"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
+    "id": "scenes/m249_distant_v7",
+    "title": "M249 \u00b7 Distant bursts beyond the ridge \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 214579,
+    "rate": 48000,
+    "seconds": 4.470396,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_distant_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_distant_v7.mp3",
+    "sha256": "1897ef6bec0f2619bc21f18bd6bd2a5007965049e534236ae1c96ff524863d90",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Distant bursts beyond the ridge \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_distant_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_distant_v7.json",
+    "loop": false,
+    "sources": {
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
+    "id": "scenes/m249_reload_v7",
+    "title": "M249 \u00b7 Belt and reload Foley \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 230400,
+    "rate": 48000,
+    "seconds": 4.8,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_reload_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_reload_v7.mp3",
+    "sha256": "48f14aa6fb586023164e52a7e69437f0bf08522ee8de30b956d16cb729eb6f62",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Belt and reload Foley \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_reload_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_reload_v7.json",
+    "loop": false,
+    "sources": {
+      "door_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav",
+        "sha256": "756e14ce013e291f31cfbb463505db1ca1b5fabd3d0f4946d09194bec1ceadaa"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
+    "id": "scenes/m249_suppressed_v7",
+    "title": "M249 \u00b7 Suppressed bursts \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 164141,
+    "rate": 48000,
+    "seconds": 3.419604,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_suppressed_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_suppressed_v7.mp3",
+    "sha256": "4adf69a5c6eeeb74310e1170b6ed055a6ca46389401a83ff339995e0c4c52683",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Suppressed bursts \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_suppressed_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_suppressed_v7.json",
+    "loop": false,
+    "sources": {
+      "door_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav",
+        "sha256": "756e14ce013e291f31cfbb463505db1ca1b5fabd3d0f4946d09194bec1ceadaa"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
+    "id": "scenes/m249_underpass_v7",
+    "title": "M249 \u00b7 Concrete underpass \u00b7 V7",
+    "source": "V7 environments and events",
+    "frames": 180480,
+    "rate": 48000,
+    "seconds": 3.76,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_underpass_v7.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_underpass_v7.mp3",
+    "sha256": "c0fe3a530a6a1eb37ad3c4127cbd9763ff178dca40aeb45903f5c4a15945081e",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "M249 \u00b7 Concrete underpass \u00b7 V7 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/m249_underpass_v7.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/m249_underpass_v7.json",
+    "loop": false,
+    "sources": {
+      "door_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/door_v6.source.wav",
+        "sha256": "756e14ce013e291f31cfbb463505db1ca1b5fabd3d0f4946d09194bec1ceadaa"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      }
+    }
+  },
+  {
     "id": "scenes/murmurs_v7",
     "title": "Muffled voices behind a door \u00b7 V7",
     "source": "V7 environments and events",
