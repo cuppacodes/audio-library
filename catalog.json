@@ -17,6 +17,72 @@
     "sources": {}
   },
   {
+    "id": "scenes/alley_recut_v8",
+    "title": "Urban shootout \u00b7 A distant reply between buildings \u00b7 CC0 hybrid \u00b7 V8.1",
+    "source": "V8 hybrid with CC0 field recordings",
+    "frames": 439200,
+    "rate": 48000,
+    "seconds": 9.15,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/alley_recut_v8.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/alley_recut_v8.mp3",
+    "sha256": "89776434b8ce337cc7e69c353762bee86ea6364534cead12d5cecb0c30c5cca3",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Urban shootout \u00b7 A distant reply between buildings \u00b7 CC0 hybrid \u00b7 V8.1. Original mix by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/alley_recut_v8.wav Field recordings from Free Firearms SFX Library, Ben Jaszczak and team, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/alley_recut_v8.json",
+    "loop": false,
+    "sources": {
+      "cc0_pistol": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/field/cc0_pistol.source.wav",
+        "sha256": "1f676c8e98ef5f170c367aa29c1c7d8a9ffac8cbdc5db76dd79c422bd7be9778",
+        "origin": "https://raw.githubusercontent.com/buddingmonkey/FreeFirearmsSFXLibrary/beb2f4041f3d6740fa0aeaf0e71159bd65a78c1b/Master%20Tracks/1911/A_41.wav",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Free Firearms SFX Library, Ben Jaszczak and team",
+        "original_sha256": "2a35d1c24f25f54d70cbd328d63b5c82ed93eef31d8265b37a83ba50d23a2ea1",
+        "start_frame": 54381,
+        "frames": 60000
+      },
+      "cc0_rifle_a": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/field/cc0_rifle_a.source.wav",
+        "sha256": "ea1ab9cf34f6c5c555fdfb13f3720aeff563ad3c48ac1d86bb3203ff001d2a5e",
+        "origin": "https://raw.githubusercontent.com/buddingmonkey/FreeFirearmsSFXLibrary/beb2f4041f3d6740fa0aeaf0e71159bd65a78c1b/Master%20Tracks/AK-47/C_25.wav",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Free Firearms SFX Library, Ben Jaszczak and team",
+        "original_sha256": "17cf3e4589b344c5dfa15ffd5e8ac4fc5cbd40afc191d1a70d17add384cb99f5",
+        "start_frame": 37721,
+        "frames": 32640
+      },
+      "cc0_rifle_b": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/field/cc0_rifle_b.source.wav",
+        "sha256": "a5fb42bfaafdf6a8a005400dd1b17c04764e42533c786e40938fb5fcbec5020f",
+        "origin": "https://raw.githubusercontent.com/buddingmonkey/FreeFirearmsSFXLibrary/beb2f4041f3d6740fa0aeaf0e71159bd65a78c1b/Master%20Tracks/AK-47/C_28.wav",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Free Firearms SFX Library, Ben Jaszczak and team",
+        "original_sha256": "da2e211bf619e145e7d9d69ce5c8b4c48b66b8df694657c1945abd87ef2fb89f",
+        "start_frame": 51741,
+        "frames": 32640
+      },
+      "cc0_short": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/field/cc0_short.source.wav",
+        "sha256": "6982beea03e736805a20b4d81c1fc5f962f83e494faab4392df0074330ce1ad8",
+        "origin": "https://raw.githubusercontent.com/buddingmonkey/FreeFirearmsSFXLibrary/beb2f4041f3d6740fa0aeaf0e71159bd65a78c1b/Master%20Tracks/PPSh/P_32.wav",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Free Firearms SFX Library, Ben Jaszczak and team",
+        "original_sha256": "dde61f953d98dc6bbe22a999a20f47a285306286c1f3ef7d89067c0708908fef",
+        "start_frame": 38023,
+        "frames": 84000
+      },
+      "gunshot_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/gunshot_v6.source.wav",
+        "sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+      },
+      "rifle_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/rifle_v6.source.wav",
+        "sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+      }
+    }
+  },
+  {
     "id": "scenes/alley_v8",
     "title": "Distant exchange across the city \u00b7 CC0 hybrid \u00b7 V8",
     "source": "V8 hybrid with CC0 field recordings",
@@ -185,6 +251,48 @@
     }
   },
   {
+    "id": "scenes/haunt_recut_v8",
+    "title": "Haunt \u00b7 A choke and a lunge in the stairwell \u00b7 V8.1",
+    "source": "V8 layered scene with saved sources",
+    "frames": 271200,
+    "rate": 48000,
+    "seconds": 5.65,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/haunt_recut_v8.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/haunt_recut_v8.mp3",
+    "sha256": "7f84f47934db0ccf31de2677bbe6f76584a447b21bf7cff12532196813e6a288",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Haunt \u00b7 A choke and a lunge in the stairwell \u00b7 V8.1 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/haunt_recut_v8.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/haunt_recut_v8.json",
+    "loop": false,
+    "sources": {
+      "catch_breath": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/catch_breath.source.wav",
+        "sha256": "c097fe78995c54a3bff69b72bf6d3c74132a1bd1a704248c29907b23288b350e"
+      },
+      "infected_shriek": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/infected_shriek.source.wav",
+        "sha256": "9a2c8bb97e8cedc0fb8c16bc1f7f96be81373d44dec59ce13dd866becfc3f8ef"
+      },
+      "infected_choke": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/infected_choke.source.wav",
+        "sha256": "4efb3e5d29bcfc7035c8877f15c557c48fad64dbd2c60bd38fb5b41f3c0fb7e6"
+      },
+      "teeth_click": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/teeth_click.source.wav",
+        "sha256": "ad04b21d791cf662930bc574bf8ba83791077060445b0d48acfa1421017b272c"
+      },
+      "throat_rattle": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/throat_rattle.source.wav",
+        "sha256": "8208c7a28f9b335a55eecd44f999fe2ad87f295cb9ee4baa0e8c6bef60260540"
+      },
+      "infected_groans": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/infected_groans.source.wav",
+        "sha256": "554b4aa33866669bc002c3e449f4f06bed3b210617a948f014feff8aa1af03c2"
+      }
+    }
+  },
+  {
     "id": "scenes/haunt_v8",
     "title": "Something breathing in the stairwell \u00b7 V8",
     "source": "V8 procedural scene",
@@ -200,6 +308,56 @@
     "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/haunt_v8.json",
     "loop": false,
     "sources": {}
+  },
+  {
+    "id": "scenes/horde_recut_v8",
+    "title": "Horde \u00b7 Infected voices closing in through leaves \u00b7 V8.1",
+    "source": "V8 layered scene with saved sources",
+    "frames": 408000,
+    "rate": 48000,
+    "seconds": 8.5,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/horde_recut_v8.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/horde_recut_v8.mp3",
+    "sha256": "47e2b81e938816995189ac313166b3d346a197d6bbc575cdc7f5d4e11e1b8de6",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Horde \u00b7 Infected voices closing in through leaves \u00b7 V8.1 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/horde_recut_v8.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/horde_recut_v8.json",
+    "loop": false,
+    "sources": {
+      "infected_shriek": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/infected_shriek.source.wav",
+        "sha256": "9a2c8bb97e8cedc0fb8c16bc1f7f96be81373d44dec59ce13dd866becfc3f8ef"
+      },
+      "frayed_voice": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/frayed_voice.source.wav",
+        "sha256": "7e089d6e4c131ef10997b4d3ced7558fe0ec27488843b45d017c6fc5b45f5148"
+      },
+      "guttural": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/guttural.source.wav",
+        "sha256": "75d4036a0472e1ae9e3fe2c30be1bfae5ffa14dc9b58bce9f3b08a1cff3c0d2d"
+      },
+      "hiss": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/hiss.source.wav",
+        "sha256": "34cf6b51644934a5f2e60f0d1aa8ea528b141719166f50705ac763917b670440"
+      },
+      "distant_moan": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/distant_moan.source.wav",
+        "sha256": "e23d1c9dfb3d54172b7210381d9ce5f58344f19b6fb23fbd5bedfc0e5a49cbbc"
+      },
+      "teeth_click": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/teeth_click.source.wav",
+        "sha256": "ad04b21d791cf662930bc574bf8ba83791077060445b0d48acfa1421017b272c"
+      },
+      "snarl": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/snarl.source.wav",
+        "sha256": "a2358b5e07fe8dce3cc8698127a884ea8a8faeb4f188a418871f474a5a032298"
+      },
+      "infected_groans": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/infected_groans.source.wav",
+        "sha256": "554b4aa33866669bc002c3e449f4f06bed3b210617a948f014feff8aa1af03c2"
+      }
+    }
   },
   {
     "id": "scenes/horde_v8",
@@ -268,6 +426,32 @@
     "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/overrun_v8.json",
     "loop": false,
     "sources": {}
+  },
+  {
+    "id": "scenes/pursuit_recut_v8",
+    "title": "Motorbike pursuit \u00b7 Wail and yelp passing in the street \u00b7 V8.1",
+    "source": "V8 layered scene with saved sources",
+    "frames": 496800,
+    "rate": 48000,
+    "seconds": 10.35,
+    "channels": 2,
+    "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/pursuit_recut_v8.wav",
+    "mp3": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/pursuit_recut_v8.mp3",
+    "sha256": "9e8c0b64d596a56758f5bd8db7a725d06201b2a15ac7b9b84e648c82c73f20e3",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Motorbike pursuit \u00b7 Wail and yelp passing in the street \u00b7 V8.1 by cuppacodes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) https://github.com/cuppacodes/audio-library/blob/main/scenes/pursuit_recut_v8.wav",
+    "recipe": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/pursuit_recut_v8.json",
+    "loop": false,
+    "sources": {
+      "siren_v6": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/neural/siren_v6.source.wav",
+        "sha256": "da3774c5d771e4dee02ac37cc4261d00fc9c26d343045bffd8805b27fc2454bb"
+      },
+      "cruiser_yelp": {
+        "wav": "https://raw.githubusercontent.com/cuppacodes/audio-library/main/scenes/cruiser_yelp.source.wav",
+        "sha256": "b302f31bba011d9fc34d85d549491f5fbbfbd46f72e31659edd24200cf2361b5"
+      }
+    }
   },
   {
     "id": "scenes/pursuit_v8",

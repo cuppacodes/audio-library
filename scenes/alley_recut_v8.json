@@ -1,0 +1,458 @@
+{
+  "version": 8,
+  "seconds": 9.15,
+  "seed": 8022,
+  "place": "blocks",
+  "loop": false,
+  "target_lufs": -23,
+  "takes": {
+    "cc0_pistol": {
+      "track": "Master Tracks/1911/A_41.wav",
+      "start_frame": 54381,
+      "frames": 60000,
+      "source_sha256": "1f676c8e98ef5f170c367aa29c1c7d8a9ffac8cbdc5db76dd79c422bd7be9778",
+      "original_sha256": "2a35d1c24f25f54d70cbd328d63b5c82ed93eef31d8265b37a83ba50d23a2ea1",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "cc0_rifle_a": {
+      "track": "Master Tracks/AK-47/C_25.wav",
+      "start_frame": 37721,
+      "frames": 32640,
+      "source_sha256": "ea1ab9cf34f6c5c555fdfb13f3720aeff563ad3c48ac1d86bb3203ff001d2a5e",
+      "original_sha256": "17cf3e4589b344c5dfa15ffd5e8ac4fc5cbd40afc191d1a70d17add384cb99f5",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "cc0_rifle_b": {
+      "track": "Master Tracks/AK-47/C_28.wav",
+      "start_frame": 51741,
+      "frames": 32640,
+      "source_sha256": "a5fb42bfaafdf6a8a005400dd1b17c04764e42533c786e40938fb5fcbec5020f",
+      "original_sha256": "da2e211bf619e145e7d9d69ce5c8b4c48b66b8df694657c1945abd87ef2fb89f",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "cc0_short": {
+      "track": "Master Tracks/PPSh/P_32.wav",
+      "start_frame": 38023,
+      "frames": 84000,
+      "source_sha256": "6982beea03e736805a20b4d81c1fc5f962f83e494faab4392df0074330ce1ad8",
+      "original_sha256": "dde61f953d98dc6bbe22a999a20f47a285306286c1f3ef7d89067c0708908fef",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "gunshot_v6": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "A single loud handgun gunshot outdoors. One extremely sharp crack and deep concussive bang followed by a rolling echo fading into silence across a field. Clean isolated sound effect.",
+      "seconds": 4,
+      "seed": 844,
+      "guidance": 4,
+      "steps": 100,
+      "source_sha256": "07f9a308b9dc292afad53ee2b502281761529218e547d5db212ca5ec182d7712"
+    },
+    "rifle_v6": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "A single very loud rifle shot, explosive boom echoes over a wide open valley, distant echoes roll away into silence. Field recording.",
+      "seconds": 4.5,
+      "seed": 522,
+      "guidance": 4,
+      "steps": 100,
+      "source_sha256": "82e2443d5379e0045954f6ed61740c1defcb7d2125da67afedc7e0573da50870"
+    }
+  },
+  "layers": {
+    "wind": {
+      "source": "air",
+      "gain_db": -40,
+      "pan": 0.46,
+      "send_db": -12
+    },
+    "ground": {
+      "source": "rumble",
+      "gain_db": -42,
+      "high": 251,
+      "send_db": -9
+    },
+    "air_0": {
+      "source": "cc0_pistol",
+      "at": 0.63,
+      "duration": 0.37,
+      "gain_db": -0.8,
+      "distance_m": 86,
+      "pan": -0.58,
+      "attack_ms": 1,
+      "semitones": -0.72,
+      "send_db": -3.8
+    },
+    "body_1": {
+      "source": "gunshot_v6",
+      "at": 1.1,
+      "duration": 1.3,
+      "gain_db": -9.6,
+      "pan": -0.52,
+      "trim": 0.04,
+      "semitones": 0.5,
+      "low": 117,
+      "high": 3830,
+      "distance_m": 115,
+      "send_db": -5.4,
+      "attack_ms": 0.9,
+      "release_ms": 253
+    },
+    "air_1": {
+      "source": "cc0_pistol",
+      "at": 1.1,
+      "duration": 0.37,
+      "gain_db": -1.8,
+      "distance_m": 91,
+      "pan": -0.58,
+      "attack_ms": 1,
+      "semitones": 0,
+      "send_db": -3.8
+    },
+    "air_2": {
+      "source": "cc0_pistol",
+      "at": 1.28,
+      "duration": 0.37,
+      "gain_db": -1.17,
+      "distance_m": 89,
+      "pan": -0.58,
+      "attack_ms": 1,
+      "semitones": 0.72,
+      "send_db": -3.8
+    },
+    "body_3": {
+      "source": "discharge",
+      "at": 1.88,
+      "duration": 0.47,
+      "gain_db": -3.6,
+      "distance_m": 177,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_3": {
+      "source": "cc0_rifle_a",
+      "at": 1.88,
+      "duration": 0.37,
+      "gain_db": 1.7,
+      "distance_m": 177,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": -0.24,
+      "send_db": -2.35
+    },
+    "body_4": {
+      "source": "discharge",
+      "at": 2.024,
+      "duration": 0.47,
+      "gain_db": -4.9,
+      "distance_m": 186,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_4": {
+      "source": "cc0_rifle_b",
+      "at": 2.024,
+      "duration": 0.37,
+      "gain_db": 0.4,
+      "distance_m": 186,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": 0.48,
+      "send_db": -2.35
+    },
+    "body_5": {
+      "source": "discharge",
+      "at": 2.16,
+      "duration": 0.47,
+      "gain_db": -3.8,
+      "distance_m": 184,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_5": {
+      "source": "cc0_rifle_a",
+      "at": 2.16,
+      "duration": 0.37,
+      "gain_db": 1.5,
+      "distance_m": 184,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": -0.48,
+      "send_db": -2.35
+    },
+    "air_6": {
+      "source": "cc0_rifle_b",
+      "at": 4.745,
+      "duration": 0.37,
+      "gain_db": 2.2,
+      "distance_m": 173,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": 0.24,
+      "send_db": -2.35
+    },
+    "body_7": {
+      "source": "discharge",
+      "at": 4.91,
+      "duration": 0.47,
+      "gain_db": -5.1,
+      "distance_m": 176,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_7": {
+      "source": "cc0_rifle_a",
+      "at": 4.91,
+      "duration": 0.37,
+      "gain_db": 0.2,
+      "distance_m": 176,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": -0.72,
+      "send_db": -2.35
+    },
+    "body_8": {
+      "source": "discharge",
+      "at": 5.08,
+      "duration": 0.47,
+      "gain_db": -2.9,
+      "distance_m": 177,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_8": {
+      "source": "cc0_rifle_b",
+      "at": 5.08,
+      "duration": 0.37,
+      "gain_db": 2.4,
+      "distance_m": 177,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": 0,
+      "send_db": -2.35
+    },
+    "body_9": {
+      "source": "discharge",
+      "at": 5.214,
+      "duration": 0.47,
+      "gain_db": -4.7,
+      "distance_m": 183,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.71,
+        "edge": 0.5,
+        "mechanism": 0.28
+      },
+      "send_db": -2.35
+    },
+    "air_9": {
+      "source": "cc0_rifle_a",
+      "at": 5.214,
+      "duration": 0.37,
+      "gain_db": 0.6,
+      "distance_m": 183,
+      "pan": 0.47,
+      "attack_ms": 1,
+      "semitones": 0.72,
+      "send_db": -2.35
+    },
+    "body_10": {
+      "source": "discharge",
+      "at": 6.17,
+      "duration": 0.47,
+      "gain_db": -7.16,
+      "distance_m": 82,
+      "pan": -0.58,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.36,
+        "edge": 0.83,
+        "mechanism": 0.28
+      },
+      "send_db": -3.8
+    },
+    "air_10": {
+      "source": "cc0_pistol",
+      "at": 6.17,
+      "duration": 0.37,
+      "gain_db": -1.19,
+      "distance_m": 82,
+      "pan": -0.58,
+      "attack_ms": 1,
+      "semitones": -0.24,
+      "send_db": -3.8
+    },
+    "reply": {
+      "source": "cc0_short",
+      "at": 3.04,
+      "duration": 0.8,
+      "gain_db": 0.075,
+      "distance_m": 156,
+      "pan": 0.06,
+      "attack_ms": 1,
+      "send_db": -1.85,
+      "high": 5140
+    },
+    "last": {
+      "source": "discharge",
+      "at": 6.76,
+      "duration": 0.47,
+      "gain_db": -2.6,
+      "distance_m": 166,
+      "pan": 0.41,
+      "attack_ms": 1,
+      "controls": {
+        "weight": 0.88,
+        "edge": 0.25,
+        "mechanism": 0.28
+      },
+      "send_db": -1.9
+    },
+    "corner": {
+      "source": "gunshot_v6",
+      "at": 0.63,
+      "duration": 1.76,
+      "gain_db": -6.1,
+      "pan": -0.47,
+      "trim": 0.026,
+      "semitones": -0.5,
+      "low": 110,
+      "high": 6200,
+      "distance_m": 93,
+      "send_db": -5,
+      "attack_ms": 1,
+      "release_ms": 319
+    },
+    "wall": {
+      "source": "rifle_v6",
+      "at": 2.202,
+      "duration": 1.6,
+      "gain_db": -4.7,
+      "pan": 0.64,
+      "trim": 0.032,
+      "semitones": -2,
+      "low": 140,
+      "high": 4200,
+      "distance_m": 147,
+      "send_db": -2.25,
+      "attack_ms": 8,
+      "release_ms": 414
+    },
+    "second_corner": {
+      "source": "rifle_v6",
+      "at": 4.748,
+      "duration": 1.73,
+      "gain_db": -3.48,
+      "pan": 0.47,
+      "semitones": 0.7,
+      "low": 116,
+      "high": 6190,
+      "distance_m": 143,
+      "send_db": -3.65,
+      "attack_ms": 0.6,
+      "release_ms": 217
+    },
+    "last_tail": {
+      "source": "gunshot_v6",
+      "at": 6.761,
+      "duration": 2.23,
+      "gain_db": -3.83,
+      "pan": 0.38,
+      "semitones": -1.7,
+      "low": 92,
+      "high": 5200,
+      "distance_m": 142,
+      "send_db": -1.3,
+      "attack_ms": 0.5,
+      "release_ms": 370
+    },
+    "far_wall": {
+      "source": "cc0_rifle_b",
+      "at": 7.126,
+      "duration": 0.395,
+      "gain_db": -6.8,
+      "pan": -0.53,
+      "semitones": -2.3,
+      "low": 115,
+      "high": 1510,
+      "distance_m": 282,
+      "attack_ms": 4,
+      "send_db": -4.5
+    },
+    "roof": {
+      "source": "gunshot_v6",
+      "at": 1.28,
+      "duration": 1.746,
+      "gain_db": -7.55,
+      "pan": -0.4,
+      "trim": 0.034,
+      "semitones": 0.8,
+      "low": 120,
+      "high": 4000,
+      "distance_m": 105,
+      "send_db": -4.2,
+      "attack_ms": 3,
+      "release_ms": 243
+    },
+    "far_end": {
+      "source": "rifle_v6",
+      "at": 7.633,
+      "duration": 1.469,
+      "gain_db": -2.85,
+      "pan": -0.68,
+      "semitones": -1,
+      "low": 137,
+      "high": 1800,
+      "distance_m": 321,
+      "send_db": -3.8,
+      "attack_ms": 1,
+      "release_ms": 431
+    },
+    "answer": {
+      "source": "rifle_v6",
+      "at": 3.12,
+      "duration": 1.42,
+      "gain_db": -6.6,
+      "pan": 0.04,
+      "trim": 0.035,
+      "semitones": -1.7,
+      "low": 96,
+      "high": 3190,
+      "distance_m": 184,
+      "send_db": -4,
+      "attack_ms": 3,
+      "release_ms": 288
+    }
+  }
+}

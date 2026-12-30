@@ -1,0 +1,533 @@
+{
+  "version": 8,
+  "seconds": 8.5,
+  "seed": 8011,
+  "place": "forest",
+  "loop": false,
+  "target_lufs": -23,
+  "layers": {
+    "wind": {
+      "source": "air",
+      "gain_db": -30,
+      "pan": 0.41,
+      "send_db": -12
+    },
+    "branches": {
+      "source": "debris",
+      "controls": {
+        "steps": [
+          [
+            0.81,
+            0.27
+          ],
+          [
+            1.36,
+            0.41
+          ],
+          [
+            2.04,
+            0.59
+          ],
+          [
+            2.56,
+            0.55
+          ],
+          [
+            3.3,
+            0.77
+          ],
+          [
+            4.13,
+            0.53
+          ],
+          [
+            4.62,
+            0.84
+          ],
+          [
+            5.01,
+            0.71
+          ],
+          [
+            5.58,
+            0.61
+          ],
+          [
+            6.68,
+            0.56
+          ],
+          [
+            7.2,
+            0.35
+          ]
+        ],
+        "softness": 0.1
+      },
+      "gain_db": -8,
+      "pan": [
+        [
+          0,
+          0.45
+        ],
+        [
+          0.65,
+          0.16
+        ],
+        [
+          1,
+          0.71
+        ]
+      ],
+      "send_db": -6
+    },
+    "rush": {
+      "source": "debris",
+      "gain_db": -12,
+      "pan": -0.57,
+      "controls": {
+        "steps": [
+          [
+            0.26,
+            0.24
+          ],
+          [
+            1.45,
+            0.31
+          ],
+          [
+            2.32,
+            0.42
+          ],
+          [
+            2.84,
+            0.5
+          ],
+          [
+            3.19,
+            0.51
+          ],
+          [
+            3.72,
+            0.69
+          ],
+          [
+            4.06,
+            0.77
+          ],
+          [
+            4.5,
+            0.9
+          ],
+          [
+            4.91,
+            0.73
+          ],
+          [
+            5.34,
+            0.66
+          ],
+          [
+            6.99,
+            0.53
+          ],
+          [
+            7.44,
+            0.36
+          ]
+        ],
+        "softness": 0.62
+      },
+      "send_db": -5
+    },
+    "far_cry": {
+      "source": "distant_moan",
+      "at": 0.04,
+      "duration": 4.46,
+      "gain_db": -4.75,
+      "pan": 0.42,
+      "trim": 0.6,
+      "semitones": -5.7,
+      "distance_m": 28,
+      "send_db": 3,
+      "low": 150,
+      "high": 3500,
+      "release_ms": 733,
+      "amp": [
+        [
+          0,
+          0.47
+        ],
+        [
+          0.54,
+          0.79
+        ],
+        [
+          1,
+          0.39
+        ]
+      ]
+    },
+    "stray": {
+      "source": "infected_groans",
+      "at": 0.28,
+      "duration": 3.52,
+      "gain_db": -2.2,
+      "pan": [
+        [
+          0,
+          -0.58
+        ],
+        [
+          1,
+          -0.38
+        ]
+      ],
+      "trim": 0.53,
+      "semitones": 0.85,
+      "distance_m": 16,
+      "high": 5680,
+      "low": 141,
+      "send_db": -1,
+      "attack_ms": 300,
+      "release_ms": 317
+    },
+    "middle": {
+      "source": "snarl",
+      "at": 0.95,
+      "duration": 4.78,
+      "gain_db": -5.55,
+      "pan": 0.19,
+      "trim": 0.56,
+      "semitones": -2.1,
+      "distance_m": 22,
+      "high": 3900,
+      "attack_ms": 251,
+      "send_db": 1,
+      "release_ms": 356
+    },
+    "shrill": {
+      "source": "frayed_voice",
+      "at": 2.32,
+      "duration": 2.54,
+      "gain_db": -4,
+      "pan": -0.78,
+      "trim": 0.27,
+      "semitones": -2.31,
+      "distance_m": 27,
+      "send_db": 2,
+      "high": 4200,
+      "release_ms": 280
+    },
+    "right": {
+      "source": "infected_shriek",
+      "at": 2.2,
+      "duration": 5.095,
+      "gain_db": -2.1,
+      "pan": [
+        [
+          0,
+          0.77
+        ],
+        [
+          0.41,
+          0.58
+        ],
+        [
+          0.52,
+          0.33
+        ],
+        [
+          1,
+          0.82
+        ]
+      ],
+      "trim": 0.02,
+      "semitones": -0.88,
+      "low": 130,
+      "high": 7690,
+      "distance_m": 4.4,
+      "send_db": -2,
+      "amp": [
+        [
+          0,
+          0.28
+        ],
+        [
+          0.16,
+          0.28
+        ],
+        [
+          0.29,
+          0.19
+        ],
+        [
+          0.44,
+          0.47
+        ],
+        [
+          0.67,
+          0.68
+        ],
+        [
+          0.75,
+          1
+        ],
+        [
+          1,
+          0.12
+        ]
+      ],
+      "release_ms": 511
+    },
+    "low": {
+      "source": "guttural",
+      "at": 3.08,
+      "duration": 1.47,
+      "gain_db": -5.4,
+      "pan": -0.03,
+      "trim": 0.08,
+      "semitones": -1.45,
+      "distance_m": 7,
+      "low": 111,
+      "release_ms": 198
+    },
+    "last": {
+      "source": "infected_groans",
+      "at": 4.46,
+      "duration": 3.087,
+      "gain_db": -2.6,
+      "pan": [
+        [
+          0,
+          -0.55
+        ],
+        [
+          0.47,
+          -0.15
+        ],
+        [
+          0.79,
+          -0.56
+        ],
+        [
+          1,
+          -0.77
+        ]
+      ],
+      "trim": 1.87,
+      "semitones": -4.5,
+      "low": 110,
+      "high": 11400,
+      "send_db": -6,
+      "distance_m": 2.41,
+      "amp": [
+        [
+          0,
+          0.3
+        ],
+        [
+          0.2,
+          0.79
+        ],
+        [
+          0.32,
+          0.56
+        ],
+        [
+          0.63,
+          1
+        ],
+        [
+          1,
+          0.12
+        ]
+      ],
+      "release_ms": 435
+    },
+    "back": {
+      "source": "hiss",
+      "at": 5.56,
+      "duration": 2.91,
+      "gain_db": 0.6,
+      "pan": 0.39,
+      "trim": 1.85,
+      "semitones": -0.92,
+      "low": 100,
+      "high": 6900,
+      "distance_m": 6,
+      "attack_ms": 445,
+      "send_db": 1,
+      "release_ms": 411
+    },
+    "scrabble": {
+      "source": "debris",
+      "gain_db": -9.5,
+      "pan": [
+        [
+          0,
+          0.27
+        ],
+        [
+          0.54,
+          0.39
+        ],
+        [
+          0.83,
+          -0.46
+        ],
+        [
+          1,
+          -0.38
+        ]
+      ],
+      "controls": {
+        "steps": [
+          [
+            4.47,
+            0.69
+          ],
+          [
+            4.72,
+            0.47
+          ],
+          [
+            5.37,
+            0.28
+          ],
+          [
+            5.62,
+            0.65
+          ],
+          [
+            6.32,
+            0.42
+          ],
+          [
+            6.82,
+            1
+          ],
+          [
+            7.44,
+            0.78
+          ],
+          [
+            7.62,
+            0.37
+          ]
+        ],
+        "softness": 0.28
+      },
+      "send_db": -5
+    },
+    "distant": {
+      "source": "guttural",
+      "at": 5.376,
+      "duration": 1.807,
+      "gain_db": -4,
+      "pan": 0.71,
+      "trim": 2.32,
+      "semitones": 2.76,
+      "high": 4500,
+      "distance_m": 13,
+      "attack_ms": 107,
+      "send_db": 1,
+      "release_ms": 370
+    },
+    "gnash": {
+      "source": "teeth_click",
+      "at": 6.911,
+      "duration": 0.817,
+      "gain_db": -10.3,
+      "pan": -0.51,
+      "trim": 0.015,
+      "semitones": -4.5,
+      "low": 540,
+      "high": 6300,
+      "attack_ms": 12,
+      "send_db": -6,
+      "release_ms": 237
+    }
+  },
+  "takes": {
+    "infected_shriek": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "Terrifying rabid zombie screaming and gnashing its teeth in short erratic bursts, sucking in a ragged wheezing breath between attacks. Horror game creature voice, dry isolated, no words.",
+      "seconds": 5.0,
+      "seed": 1846,
+      "steps": 100,
+      "guidance": 3.9,
+      "source_sha256": "9a2c8bb97e8cedc0fb8c16bc1f7f96be81373d44dec59ce13dd866becfc3f8ef"
+    },
+    "frayed_voice": {
+      "prompt": "A single woman screams in terror. Sharp strained human shriek. Distant indoor echo.",
+      "seconds": 2.7,
+      "seed": 6638,
+      "guidance": 3.7,
+      "steps": 100,
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "source_sha256": "7e089d6e4c131ef10997b4d3ced7558fe0ec27488843b45d017c6fc5b45f5148"
+    },
+    "guttural": {
+      "prompt": "A huge predatory creature lets out a guttural snarl, slow wet breathing building to a savage deep roaring growl and a rasping exhale. Isolated monster sound effect.",
+      "seconds": 5.5,
+      "seed": 1221,
+      "steps": 100,
+      "guidance": 4,
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "source_sha256": "75d4036a0472e1ae9e3fe2c30be1bfae5ffa14dc9b58bce9f3b08a1cff3c0d2d"
+    },
+    "hiss": {
+      "prompt": "A slow low terrifying snarl rising to an eerie screech, as if a monstrous animal is emerging from a dark cave. Very close, textured growling with a wet rasp.",
+      "seconds": 5.9,
+      "seed": 3521,
+      "steps": 100,
+      "guidance": 3.6,
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "source_sha256": "34cf6b51644934a5f2e60f0d1aa8ea528b141719166f50705ac763917b670440"
+    },
+    "distant_moan": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "A female zombie makes a drawn-out tortured moan, then a short piercing ragged shriek cut off by a gasp. Horror film creature vocal only. No speech or music.",
+      "seconds": 4.5,
+      "seed": 4432,
+      "steps": 100,
+      "guidance": 3.9,
+      "source_sha256": "e23d1c9dfb3d54172b7210381d9ce5f58344f19b6fb23fbd5bedfc0e5a49cbbc"
+    },
+    "teeth_click": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "Monster mouth noises, close sharp tooth clacks, sticky saliva strings and lip smacks with a hissing exhalation. A quiet horror movie sound effect.",
+      "seconds": 3.2,
+      "seed": 1112,
+      "steps": 100,
+      "guidance": 3.9,
+      "source_sha256": "ad04b21d791cf662930bc574bf8ba83791077060445b0d48acfa1421017b272c"
+    },
+    "snarl": {
+      "prompt": "A monstrous creature breathing menacingly through clenched teeth, then a short throaty roar, snarling and hissing. Detailed animalistic horror sound effect.",
+      "seconds": 5.6,
+      "seed": 7460,
+      "steps": 100,
+      "guidance": 3.8,
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "source_sha256": "a2358b5e07fe8dce3cc8698127a884ea8a8faeb4f188a418871f474a5a032298"
+    },
+    "infected_groans": {
+      "model": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "revision": "517659da401f2702565ddafda9379efc7ccfc6ab",
+      "prompt": "A single male zombie groaning in pain in an unsteady hoarse raspy voice, choking as the breath runs out. Close mic monster voice, no words, quiet background.",
+      "seconds": 4.4,
+      "seed": 9378,
+      "steps": 100,
+      "guidance": 3.9,
+      "source_sha256": "554b4aa33866669bc002c3e449f4f06bed3b210617a948f014feff8aa1af03c2"
+    }
+  }
+}
