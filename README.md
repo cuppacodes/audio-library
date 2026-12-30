@@ -1,7 +1,7 @@
 <!-- Generated from tracks.json by sound-design/scripts/library.py -->
 # Audio library
 
-Start with the **V2 stereo** mixes below. Download the WAV for editing or play the MP3. Use WAV for loops. Use the [JSON catalog](catalog.json) for direct URLs, format, duration and credit.
+Download the WAV for editing or play the MP3. Use WAV for loops. Use the [JSON catalog](catalog.json) for direct URLs, format, duration and credit.
 
 ## Credit
 
@@ -13,10 +13,16 @@ The [synthesizer and sound-design skill](https://github.com/cuppacodes/sound-des
 
 ## Procedural engine
 
-Render a recipe with `python scripts/synth.py render file.json -o take.wav` in the skill folder. Add `--mono` for a FiveM master. The V2 car, bike, duck, hinge, gunshot and siren use spectral measurements of the corresponding [studio clips](studio) by cuppacodes. The engine synthesizes the tones and noise locally, then adds a physical model and spatial processing. Earlier mono recipes remain available below.
+Render a recipe with `python scripts/synth.py render file.json -o take.wav` in the skill folder. Add `--mono` for a FiveM master. V3 recipes enforce scratch mode and need no profiles. The V2 car, bike, duck, hinge, gunshot and siren use spectral measurements of the corresponding [studio clips](studio) by cuppacodes. The engine synthesizes the tones and noise locally, then adds a physical model and spatial processing. Earlier mono recipes remain available below.
 
 | Sound | Duration | Channels | Listen | Download | Recipe |
 | --- | ---: | --- | --- | --- | --- |
+| V8 throttle and overrun · V3 | 4.60 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v3.wav) | [JSON](procedural/car_v3.json) |
+| Two duck calls · V3 | 1.06 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v3.wav) | [JSON](procedural/duck_v3.json) |
+| Outdoor gunshot · V3 | 1.72 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v3.wav) | [JSON](procedural/gunshot_v3.json) |
+| Worn door hinge · V3 | 2.47 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/hinge_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/hinge_v3.wav) | [JSON](procedural/hinge_v3.json) |
+| Inline four pass · V3 | 4.10 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/motorbike_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/motorbike_v3.wav) | [JSON](procedural/motorbike_v3.json) |
+| Passing siren · V3 | 5.60 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/siren_v3.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/siren_v3.wav) | [JSON](procedural/siren_v3.json) |
 | V8 rev and overrun · V2 | 4.75 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v2.wav) | [JSON](procedural/car_v2.json) |
 | Mallard quack · V2 | 0.63 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v2.wav) | [JSON](procedural/duck_v2.json) |
 | Outdoor gunshot · V2 | 1.24 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v2.wav) | [JSON](procedural/gunshot_v2.json) |

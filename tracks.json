@@ -19,7 +19,13 @@
     "gunshot": "Single report",
     "wind": "Wind in leaves",
     "rain": "Steady rain",
-    "vowel": "Breathy vowel"
+    "vowel": "Breathy vowel",
+    "car_v3": "V8 throttle and overrun · V3",
+    "motorbike_v3": "Inline four pass · V3",
+    "hinge_v3": "Worn door hinge · V3",
+    "duck_v3": "Two duck calls · V3",
+    "siren_v3": "Passing siren · V3",
+    "gunshot_v3": "Outdoor gunshot · V3"
   },
   "studio": {
     "car": "Car rev",
