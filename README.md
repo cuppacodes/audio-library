@@ -1,7 +1,7 @@
 <!-- Generated from tracks.json by sound-design/scripts/library.py -->
 # Audio library
 
-Download the WAV for editing or play the MP3. The WAV is the loop master. Use the [JSON catalog](catalog.json) for direct URLs, format, duration and credit.
+Start with the **V2 stereo** mixes below. Download the WAV for editing or play the MP3. Use WAV for loops. Use the [JSON catalog](catalog.json) for direct URLs, format, duration and credit.
 
 ## Credit
 
@@ -13,10 +13,20 @@ The [synthesizer and sound-design skill](https://github.com/cuppacodes/sound-des
 
 ## Procedural engine
 
-Render any downloaded recipe with `python scripts/synth.py render file.json -o take.wav` in the skill folder.
+Render a recipe with `python scripts/synth.py render file.json -o take.wav` in the skill folder. Add `--mono` for a FiveM master. The V2 car, bike, duck, hinge, gunshot and siren use spectral measurements of the corresponding [studio clips](studio) by cuppacodes. The engine synthesizes the tones and noise locally, then adds a physical model and spatial processing. Earlier mono recipes remain available below.
 
 | Sound | Duration | Channels | Listen | Download | Recipe |
 | --- | ---: | --- | --- | --- | --- |
+| V8 rev and overrun · V2 | 4.75 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car_v2.wav) | [JSON](procedural/car_v2.json) |
+| Mallard quack · V2 | 0.63 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck_v2.wav) | [JSON](procedural/duck_v2.json) |
+| Outdoor gunshot · V2 | 1.24 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot_v2.wav) | [JSON](procedural/gunshot_v2.json) |
+| Door hinge · V2 | 1.67 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/hinge_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/hinge_v2.wav) | [JSON](procedural/hinge_v2.json) |
+| Steel strike · V2 | 1.28 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/metal_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/metal_v2.wav) | [JSON](procedural/metal_v2.json) |
+| Motorbike pass · V2 | 5.28 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/motorbike_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/motorbike_v2.wav) | [JSON](procedural/motorbike_v2.json) |
+| Rain on glass · V2 · loop | 8.70 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/rain_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/rain_v2.wav) | [JSON](procedural/rain_v2.json) |
+| Street siren · V2 | 4.72 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/siren_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/siren_v2.wav) | [JSON](procedural/siren_v2.json) |
+| Vocal exhale · V2 | 1.18 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/vowel_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/vowel_v2.wav) | [JSON](procedural/vowel_v2.json) |
+| Wind through branches · V2 · loop | 9.80 s | Stereo | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/wind_v2.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/wind_v2.wav) | [JSON](procedural/wind_v2.json) |
 | V8 throttle blip | 4.10 s | Mono | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/car.wav) | [JSON](procedural/car.json) |
 | Duck call | 0.43 s | Mono | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/duck.wav) | [JSON](procedural/duck.json) |
 | Single report | 1.06 s | Mono | [MP3](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot.mp3) | [WAV](https://raw.githubusercontent.com/cuppacodes/audio-library/main/procedural/gunshot.wav) | [JSON](procedural/gunshot.json) |

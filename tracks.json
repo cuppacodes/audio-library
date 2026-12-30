@@ -1,5 +1,15 @@
 {
   "procedural": {
+    "hinge_v2": "Door hinge · V2",
+    "car_v2": "V8 rev and overrun · V2",
+    "motorbike_v2": "Motorbike pass · V2",
+    "duck_v2": "Mallard quack · V2",
+    "siren_v2": "Street siren · V2",
+    "gunshot_v2": "Outdoor gunshot · V2",
+    "wind_v2": "Wind through branches · V2",
+    "rain_v2": "Rain on glass · V2",
+    "metal_v2": "Steel strike · V2",
+    "vowel_v2": "Vocal exhale · V2",
     "hinge": "Worn door hinge",
     "car": "V8 throttle blip",
     "motorbike": "Motorbike acceleration",
